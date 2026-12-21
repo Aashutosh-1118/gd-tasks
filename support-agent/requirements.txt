@@ -1,0 +1,12 @@
+langchain-groq
+langchain-core
+groq
+pydantic>=2
+fastapi
+uvicorn
+vaderSentiment
+
+# Setup:
+#   pip install -r requirements.txt
+#   export GROQ_API_KEY=your-key
+#   uvicorn server:app
